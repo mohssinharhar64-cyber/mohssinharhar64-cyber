@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Mohcine Harhar 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2EA3F7&center=true&vCenter=true&width=600&lines=Aspiring+AI+Engineer;Building+AI+Marketing+Agents;Founder+%40+CoopCraftsPro;Learning+in+Public+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2EA3F7&center=true&vCenter=true&width=600&lines=Aspiring+AI+Agent+Engineer;Building+AI+Marketing+Agents;Founder+%40+CoopCraftsPro;Learning+in+Public+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 
-I'm on the path to becoming an **AI Engineer** — learning Python from the ground up and applying it to real projects instead of just tutorials.
+I'm on the path to becoming an **AI Agent Engineer** — learning Python from the ground up and applying it to real projects instead of just tutorials.
 
 - 🏗️ Founder of **[CoopCraftsPro](https://coopcraftspro.com)** — a WordPress store selling chicken coop PDF plans across North America
 - 🤖 Building a **custom AI agent** for digital marketing & content creation (SEO content, keyword research, automated publishing)
@@ -27,7 +27,7 @@ I'm on the path to becoming an **AI Engineer** — learning Python from the grou
 ```python
 class Mohssine:
     def __init__(self):
-        self.role = "Founder & Aspiring AI Engineer"
+        self.role = "Founder & Aspiring AI Agent Engineer"
         self.learning = ["Python", "LLM APIs", "AI Agents", "Automation"]
         self.building = "AI agent for marketing & content creation"
         self.store = "CoopCraftsPro (coopcraftspro.com)"
